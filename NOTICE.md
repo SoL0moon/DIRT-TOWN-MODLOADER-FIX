@@ -1,6 +1,6 @@
 # Notice: unofficial community build
 
-This is **Dirt Town Mod Loader 4.0.6-8bc.1**, an unofficial community build.
+This is **Modloader Fix 1.0**: Dirt Town Mod Loader 4.0.6 for game build `8bc760ee0dcf`, an unofficial community build.
 
 - All credit to **veilednet**, the original author of the Dirt Town Mod Loader (MIT licence, see `LICENSE`),
   https://github.com/veilednet/DirtTownModLoader and Nexus Mods mod 87.

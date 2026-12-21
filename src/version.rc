@@ -15,9 +15,9 @@ BEGIN
         BEGIN
             VALUE "CompanyName", "veilednet"
             VALUE "FileDescription", "Dirt Town Mod Loader"
-            VALUE "FileVersion", "4.0.6-8bc.1"
+            VALUE "FileVersion", "4.0.6 + Modloader Fix 1.0"
             VALUE "ProductName", "Dirt Town Mod Loader"
-            VALUE "ProductVersion", "4.0.6-8bc.1"
+            VALUE "ProductVersion", "4.0.6 + Modloader Fix 1.0"
             VALUE "OriginalFilename", "version.dll"
             VALUE "InternalName", "dtmodloader"
             VALUE "LegalCopyright", "Copyright (c) 2026 veilednet, MIT License"

@@ -7,7 +7,8 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build/v4"
-RELEASE = "4.0.6-8bc.1"
+RELEASE = "4.0.6"
+FIX = "Modloader Fix 1.0"  # unofficial community build: shown in the file properties as "4.0.6 + Modloader Fix 1.0"
 IMGUI = "third_party/imgui-1.92.9-docking"
 
 
@@ -15,7 +16,7 @@ def bundles():
     dll = (BUILD / "version.dll").read_bytes()
     version = RELEASE.partition("-")[0]
     if (b"DT-MOD-LOADER-VERSION=" + version.encode() + b";" not in dll
-            or RELEASE.encode("utf-16-le") not in dll):
+            or (RELEASE + " + " + FIX).encode("utf-16-le") not in dll):
         raise ValueError("Unexpected loader build. Run build.bat and check RELEASE.")
     readme = (ROOT / "INSTALL.txt").read_bytes().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
     player = {
@@ -35,8 +36,8 @@ def bundles():
     ]
     sources.extend("docs/" + p.name for p in (ROOT / "docs").glob("*.md"))
     sdk = {path: (ROOT / path).read_bytes() for path in sources}
-    return {f"DirtTownModLoader_{RELEASE}.zip": player,
-            f"DirtTownModLoader_SDK_{RELEASE}.zip": sdk}
+    return {"ModloaderFix-1.0.zip": player,
+            "ModloaderFix-1.0-SDK.zip": sdk}
 
 
 def package(out, check=None):
