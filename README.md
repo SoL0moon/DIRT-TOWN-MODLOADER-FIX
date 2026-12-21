@@ -2,6 +2,20 @@
 
 > **Unofficial Modloader Fix 1.0** (Dirt Town Mod Loader 4.0.6 for game build `8bc760ee0dcf`). All credit to veilednet (original author) and Fabinext (8bc760ee0dcf port, [PR #10](https://github.com/veilednet/DirtTownModLoader/pull/10)). It adds public build `8bc760ee0dcf` (Steam 27535554) plus a ground height fix for that build. It will be obsolete once the official release supports `8bc760ee0dcf`. Official loader: https://github.com/veilednet/DirtTownModLoader · This fix: https://github.com/SoL0moon/DIRT-TOWN-MODLOADER-FIX
 
+> **Playing GRAVELGENERATOR? You don't need this – its [installer](https://github.com/SoL0moon/GRAVELGENERATOR/releases/latest) already includes the fix.**
+
+## Install Modloader Fix 1.0 in 3 steps
+
+1. Download **[ModloaderFix-1.0-installer.zip](https://github.com/SoL0moon/DIRT-TOWN-MODLOADER-FIX/releases/latest/download/ModloaderFix-1.0-installer.zip)** and unpack it (right-click > Extract All).
+2. Close Dirt Town, then double-click **CLICK HERE TO INSTALL.bat** and type YES.
+3. Start the game. Done – your mods load on the December 20 update (game build `8bc760ee0dcf`).
+
+Your old `version.dll` is kept as `version.dll.bak`. To undo: delete `version.dll` and rename `version.dll.bak` back to `version.dll`. Windows says "Windows protected your PC"? Click **More info > Run anyway**.
+
+Everything below is the original Mod Loader documentation (for mod authors and builders; the SDK is in `sdk/`, `examples/` and `docs/` of this repo).
+
+---
+
 **4.0.6** for Windows x64 supports staging3 `6b14b4017d86` (Steam 27489676), public `25c710534b58` (Steam 27366926) and staging2 `3c3449b46d64` (Steam 27345207). The loader handles file replacements, text edits, packaged sites and native plugins. Check [game builds](docs/GAME_VERSIONS.md) for older versions and plugin compatibility.
 
 **Making a machine?** Start with Dirt Town's [own mod format](docs/OFFICIAL_MODS.md). The game loads the machine, runs its standard Luau scripts and lists it at the station. Use the game's MODS page, Reload and Workshop for native content. None of those features requires this DLL.
