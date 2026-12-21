@@ -1,8 +1,12 @@
-# Dirt Town Mod Loader
+<h1 align="center">DIRT TOWN MODLOADER FIX 1.0</h1>
+
+<h2 align="center"><a href="https://github.com/SoL0moon/DIRT-TOWN-MODLOADER-FIX/releases/latest/download/ModloaderFix-1.0-installer.zip"><b>&gt;&gt;&gt; CLICK HERE TO DOWNLOAD THE MODLOADER FIX INSTALLER &lt;&lt;&lt;</b></a></h2>
+
+<p align="center"><sub>(the download starts right away - unpack the zip, double-click <b>CLICK HERE TO INSTALL.bat</b>, type <b>YES</b>, done)</sub></p>
+
+<p align="center"><b>Playing GRAVELGENERATOR? You don't need this separately - the <a href="https://github.com/SoL0moon/GRAVELGENERATOR/releases/latest/download/GRAVELGENERATOR-1.6.0-installer.zip">GRAVELGENERATOR installer</a> already includes the fix.</b></p>
 
 > **Unofficial Modloader Fix 1.0** (Dirt Town Mod Loader 4.0.6 for game build `8bc760ee0dcf`). All credit to veilednet (original author) and Fabinext (8bc760ee0dcf port, [PR #10](https://github.com/veilednet/DirtTownModLoader/pull/10)). It adds public build `8bc760ee0dcf` (Steam 27535554) plus a ground height fix for that build. It will be obsolete once the official release supports `8bc760ee0dcf`. Official loader: https://github.com/veilednet/DirtTownModLoader · This fix: https://github.com/SoL0moon/DIRT-TOWN-MODLOADER-FIX
-
-> **Playing GRAVELGENERATOR? You don't need this – its [installer](https://github.com/SoL0moon/GRAVELGENERATOR/releases/latest) already includes the fix.**
 
 ## Install Modloader Fix 1.0 in 3 steps
 
@@ -15,6 +19,8 @@ Your old `version.dll` is kept as `version.dll.bak`. To undo: delete `version.dl
 Everything below is the original Mod Loader documentation (for mod authors and builders; the SDK is in `sdk/`, `examples/` and `docs/` of this repo).
 
 ---
+
+# Dirt Town Mod Loader (original documentation)
 
 **4.0.6** for Windows x64 supports staging3 `6b14b4017d86` (Steam 27489676), public `25c710534b58` (Steam 27366926) and staging2 `3c3449b46d64` (Steam 27345207). The loader handles file replacements, text edits, packaged sites and native plugins. Check [game builds](docs/GAME_VERSIONS.md) for older versions and plugin compatibility.
 
