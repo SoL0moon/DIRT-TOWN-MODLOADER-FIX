@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.0.6-8bc.1 (unofficial community build)
+
+- Unofficial build of the changes below, made because the official release does not support `8bc760ee0dcf` yet. All credit to veilednet and to Fabinext, who ported the loader to `8bc760ee0dcf` in pull request #10.
+- Ground height on `8bc760ee0dcf`: the terrain height routine moved and has a new form there, so the loader did not find it and mods that pour or dig ground (for example GRAVELGENERATOR) did nothing. The loader now recognises it on this build (guarded by a byte check of the routine).
+- Version `4.0.6-8bc.1` in the file properties and the release name. `ModLoaderVersion()` still reports `4.0.6`, so mods that ask for loader 4.0.6 keep loading.
+
 ## Unreleased
 
 - Added public `8bc760ee0dcf` (Steam 27535554), the December 20 public update. All earlier builds stay supported, with SDK v5.

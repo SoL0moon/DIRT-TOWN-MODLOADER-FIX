@@ -1,4 +1,14 @@
-Dirt Town Mod Loader 4.0.6 | Windows x64
+Dirt Town Mod Loader 4.0.6-8bc.1 (UNOFFICIAL) | Windows x64
+
+UNOFFICIAL COMMUNITY BUILD. All credit to veilednet (original author) and
+Fabinext (8bc760ee0dcf port, pull request #10). It adds public build
+8bc760ee0dcf (Steam 27535554, the December 20 update) and a ground height fix
+for it. It will be obsolete once the official release supports 8bc760ee0dcf.
+On 8bc760ee0dcf, extended Luau's world.jobs and world.complete_job are off,
+and native plugins (Cab Screen, Diesel Smoke, Trainer, ...) need their own
+updates. Report problems with this build to its uploader, not to veilednet.
+
+Based on 4.0.6:
 
 This release adds staging3 build 6b14b4017d86 (Steam 27489676).
 It retains public build 25c710534b58 (Steam 27366926).
