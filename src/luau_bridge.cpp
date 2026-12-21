@@ -344,6 +344,13 @@ void FindTerrain() {
             g_tf.nmCall = p2 ? DispAfter(p2, 0x10, "\xFF\x90", 2) : 0;
         }
     }
+    // Public 8bc760ee0dcf: the height function is now a tail call (mov rax, [rcx+8]; cmp qword [rax+0x29C0], 0; je;
+    // lea rcx, [rax+0x29B0]; jmp [rax+0x29C8]), so the pattern above misses it. Same std::function layout as before.
+    if (!H && g_api && g_api->game_id && !strcmp(g_api->game_id, "8bc760ee0dcf") && g_textHi > 0x1CF830 &&
+        !memcmp(g_ib + 0x1CF810, "\x48\x8B\x41\x08\x48\x83\xB8\xC0\x29\x00\x00\x00\x74\x12\x48\x8D\x88\xB0\x29\x00\x00"
+                                 "\x48\xFF\xA0\xC8\x29\x00\x00", 28)) {
+        H = 0x1CF810; g_tf.hCheck = 0x29C0; g_tf.hStore = 0x29B0; g_tf.hCall = 0x29C8;
+    }
     g_tf.ok = g_tf.hCheck && g_tf.hStore && g_tf.hCall && g_tf.hCall == g_tf.hStore + 0x18 && g_tf.idCall == g_tf.idStore + 0x18 &&
               g_tf.nmCall == g_tf.nmStore + 0x18;
     Log("luau: terrain: height at machine+0x%X, material at +0x%X, names at +0x%X (functions +0x%X, +0x%X)%s", g_tf.hStore,
