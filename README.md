@@ -4,8 +4,6 @@
 
 <p align="center"><sub>(the download starts right away - unpack the zip, double-click <b>CLICK HERE TO INSTALL.bat</b>, type <b>YES</b>, done)</sub></p>
 
-<p align="center"><b>Playing GRAVELGENERATOR? You don't need this separately - the <a href="https://github.com/SoL0moon/GRAVELGENERATOR/releases/latest/download/GRAVELGENERATOR-1.6.0-installer.zip">GRAVELGENERATOR installer</a> already includes the fix.</b></p>
-
 > **Unofficial Modloader Fix 1.0** (Dirt Town Mod Loader 4.0.6 for game build `8bc760ee0dcf`). All credit to veilednet (original author) and Fabinext (8bc760ee0dcf port, [PR #10](https://github.com/veilednet/DirtTownModLoader/pull/10)). It adds public build `8bc760ee0dcf` (Steam 27535554) plus a ground height fix for that build. It will be obsolete once the official release supports `8bc760ee0dcf`. Official loader: https://github.com/veilednet/DirtTownModLoader · This fix: https://github.com/SoL0moon/DIRT-TOWN-MODLOADER-FIX
 
 ## Install Modloader Fix 1.0 in 3 steps
